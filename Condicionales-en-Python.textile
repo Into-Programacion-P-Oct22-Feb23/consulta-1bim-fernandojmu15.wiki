@@ -1,0 +1,14 @@
+**Realice una investigación sobre: condicionales en Python**
+La estructura de control if ... (en inglés "if" significa "si" (condición))permite que un programa ejecute unas instrucciones cuando se cumplan una condición.
+La sintaxis de la construcción if es la siguiente:
+if condición:
+Aquí van las órdenes que se ejecutan si la condición es cierta y que pueden ocupar varias líneas.
+La ejecución de esta construcción es la siguiente:
+La condición siempre se evaluara.
+Si el resultado es True se ejecuta el bloque de sentencias.
+Si el resultado es False no se ejecuta el bloque de sentencias.
+La primera línea contiene la condición a evaluar y es una expresión lógica y siempre debe terminar por dos puntos (:).
+
+Después viene el bloque de órdenes que se ejecutan cuando la condición se cumple. Este bloque debe ir sangrado, puesto que Python utiliza el sangrado para reconocer las líneas que forman un bloque de instrucciones. Se suele utilizar en Python cuatro espacios en el sangrado. Al escribir dos puntos (:) al final de una línea, el editor sangrará automáticamente las líneas siguientes. Para terminar un bloque, basta con volver al principio de la línea.
+
+
