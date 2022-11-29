@@ -1,0 +1,17 @@
+**Realice una investigación sobre: ¿Cómo ingresar datos por teclado en python?**
+La función input(), es aquella que nos permite obtener los datos de cualquier tipo que el cliente o usuario ingresan por medio del teclado; para pedir datos por teclado en python solo debemos seguir con la siguiente sintaxis:
+nombre_variable= input("Mensaje en pantalla")
+Para pedir un número por teclado para realizar operaciones es recomendable especificar el tipo de variable con el que se va a ejecutar mediante el cual debemos indicar si esta es de tipo entera (int) o flotante (Float). Si no se define algún tipo de variable esta será tomada como cadena. Para eso lo podemos hacer de la siguiente manera.
+Si es entero:
+nombre_variable= int(input("Ingresa un entero"))
+Si es flotante:
+nombre_variable= float(input("Ingresa un flotante o decimal"))
+**Variables en la función input()**
+En la función input podemos concatenar una variable, para esto primero debemos tener el valor guardado en un variable y luego con un coma (,) podemos concatenar, ejemplo:
+año = 2021
+edad= int(input("Que edad cumples en el año ",año))
+**Variables como argumento de la función input()**
+Esta es una funcionalidad que nos permite aplicar las versiones desde las 3.6 en adelante. Ya que las versiones anteriores a esta causaban problemas cuando se querían concatenar variables en el argumento de esta función. Para llevar a cabo esta función con argumentos debemos seguir la siguiente sintaxis:
+argumento = "Byspel"
+nombre_variable = input(f"Mensaje a mostrar {argumento}")
+Lo que hace la letra «f» es darle un formato a nuestra función, para poder pasar el argumento sin error.
